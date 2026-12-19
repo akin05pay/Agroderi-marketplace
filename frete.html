@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Agroderi • Frete internacional</title>
+<style>body{font:16px Arial;color:#164038;margin:3%}a{color:#076448}</style>
+<a href="./">← Agroderi</a><h2>Frete internacional</h2>
+<p>Escolha Ocean para frete marítimo. Copie o valor estimado para a calculadora na aba anterior. A disponibilidade depende da rota e da carga.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.freightos.com/freight-resources/freight-rate-free-calculator/">Consultar diretamente na Freightos ↗</a></p>
+<div id="fo-widget-calc"></div>
+<script src="https://storage.googleapis.com/freightos-widget-prod/latest/dist/widget.js?app=undefined"></script>
+<script>
+if(window.Fr8osWidget) Fr8osWidget.widgets.FreightEstimator.run({
+ selector:'#fo-widget-calc',enabledModes:['OCEAN','AIR','EXPRESS'],enabledResults:['TRANSIT_TIMES','PRICE'],
+ calcType:'FreightEstimator',title:'Freightos Marketplace Estimator',forceFail:false,
+ noResults:{subtitle:'Sem estimativa para esta rota',CTA:'Freightos'},
+ calculatingScreen:{title:'Consultando fretes…',subtitle:'Freightos'},
+ background:{image:'https://storage.googleapis.com/festatic.freightos.com/images/co2_background.svg'},warehousesEnabled:[]
+})
+</script></html>
